@@ -1,0 +1,45 @@
+CHESS_SOLVER_PROOF_V1
+VARIANT standard8x8
+ROOT 4r3/p1p1pPp1/P1P1P1P1/5K2/3p2P1/7p/3P1ppr/3R1nkq w - - 0 1
+CLAIM WHITE_WINS
+OR_NODES 40
+2N5/p5p1/P5P1/8/3p1K2/3p2pp/3P1ppr/3R1nkq w - - | c8b6
+2N5/p7/P7/6K1/3p4/3p1ppp/3P1ppr/3R1nkq w - - | c8b6
+4N3/p1p1p1p1/P1P1P1P1/5K2/6P1/3p3p/3P1ppr/3R1nkq w - - | e8f6
+4N3/p1p3p1/P1P3P1/8/5K2/3p2pp/3P1ppr/3R1nkq w - - | e8d6
+4N3/p1p5/P1P5/6K1/8/3p1ppp/3P1ppr/3R1nkq w - - | e8d6
+4r3/p1p1pPp1/P1P1P1P1/5K2/3p2P1/7p/3P1ppr/3R1nkq w - - | f7e8n
+6N1/p1p1p3/P1P1P3/8/5K2/3p2pp/3P1ppr/3R1nkq w - - | g8f6
+8/6p1/6P1/8/3p1K2/1p1p1Qpp/3P1ppr/3R1nkq w - - | f3g3
+8/6p1/6P1/8/3p1K2/3p2Qp/1p1P1ppr/3R1nkq w - - | f4f3
+8/6p1/6P1/8/3p4/3p1KQp/3P1ppr/1b1R1nkq w - - | d1f1
+8/6p1/6P1/8/3p4/3p1KQp/3P1ppr/1b3k1q w - - | g3f2
+8/6p1/6P1/8/3p4/3p1KQp/3P1ppr/1n1R1nkq w - - | d1f1
+8/6p1/6P1/8/3p4/3p1KQp/3P1ppr/1n3k1q w - - | g3f2
+8/6p1/6P1/8/3p4/3p1KQp/3P1ppr/1q1R1nkq w - - | g3f2
+8/6p1/6P1/8/3p4/3p1KQp/3P1ppr/1r1R1nkq w - - | g3f2
+8/6p1/Pp4P1/8/3p1K2/3p2pp/3P1ppr/3R1nkq w - - | a6a7
+8/8/1N6/6K1/3p4/1p1p1ppp/3P1ppr/3R1nkq w - - | b6c4
+8/8/8/4N1K1/3p4/3p1ppp/3P1ppr/1b1R1nkq w - - | e5f3
+8/8/8/4N1K1/3p4/3p1ppp/3P1ppr/1n1R1nkq w - - | e5f3
+8/8/8/4N1K1/3p4/3p1ppp/3P1ppr/1q1R1nkq w - - | e5f3
+8/8/8/4N1K1/3p4/3p1ppp/3P1ppr/1r1R1nkq w - - | e5f3
+8/8/8/6K1/2Np4/3p1ppp/1p1P1ppr/3R1nkq w - - | c4e5
+8/8/Pp6/6K1/3p4/3p1ppp/3P1ppr/3R1nkq w - - | a6a7
+8/P5p1/6P1/1p6/3p1K2/3p2pp/3P1ppr/3R1nkq w - - | a7a8q
+8/P7/8/1p4K1/3p4/3p1ppp/3P1ppr/3R1nkq w - - | a7a8n
+8/p1P3p1/P5P1/3p4/5K2/3p2pp/3P1ppr/3R1nkq w - - | c7c8n
+8/p1P5/P7/3p2K1/8/3p1ppp/3P1ppr/3R1nkq w - - | c7c8n
+8/p1p1P1p1/P1P3P1/8/5Kp1/3p3p/3P1ppr/3R1nkq w - - | e7e8n
+8/p1p1P3/P1P5/5p2/5K2/3p2pp/3P1ppr/3R1nkq w - - | f4g5
+8/p1p1P3/P1P5/6K1/5p2/3p2pp/3P1ppr/3R1nkq w - - | e7e8n
+8/p1p1p1P1/P1P1P3/8/5Kp1/3p3p/3P1ppr/3R1nkq w - - | g7g8n
+8/p1p1p3/P1P1P1P1/5p2/5KP1/3p3p/3P1ppr/3R1nkq w - - | g6g7
+8/p1p1p3/P1P1PpP1/5K2/6P1/3p3p/3P1ppr/3R1nkq w - - | f5f4
+8/p1p3p1/P1P1P1P1/5p2/5KP1/3p3p/3P1ppr/3R1nkq w - - | e6e7
+8/p1p3p1/P1P1PpP1/5K2/6P1/3p3p/3P1ppr/3R1nkq w - - | f5f4
+8/p1p5/P1P1Pp2/8/5K2/3p2pp/3P1ppr/3R1nkq w - - | e6e7
+8/p5p1/P1Pp2P1/8/5K2/3p2pp/3P1ppr/3R1nkq w - - | c6c7
+8/p7/P1Pp4/6K1/8/3p1ppp/3P1ppr/3R1nkq w - - | c6c7
+N7/8/8/6K1/1p1p4/3p1ppp/3P1ppr/3R1nkq w - - | a8b6
+Q7/6p1/6P1/8/1p1p1K2/3p2pp/3P1ppr/3R1nkq w - - | a8f3

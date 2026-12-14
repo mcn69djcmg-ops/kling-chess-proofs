@@ -1,0 +1,11 @@
+CHESS_SOLVER_PROOF_V1
+VARIANT standard8x8
+ROOT 8/3p4/3Pp3/4P1p1/3K2P1/1pNP2p1/prp1p1P1/QnkbB3 w - - 0 1
+CLAIM WHITE_WINS
+OR_NODES 6
+8/3p4/3P4/3pP1p1/3K2P1/1p1P2p1/prp1p1P1/QnkbB3 w - - | e1c3
+8/3p4/3P4/3pP1p1/3K2P1/1pBP2p1/prp3P1/Qnkbb3 w - - | a1b2
+8/3p4/3P4/3pP1p1/3K2P1/1pBP2p1/prp3P1/Qnkbn3 w - - | a1b2
+8/3p4/3P4/3pP1p1/3K2P1/1pBP2p1/prp3P1/Qnkbq3 w - - | a1b2
+8/3p4/3P4/3pP1p1/3K2P1/1pBP2p1/prp3P1/Qnkbr3 w - - | a1b2
+8/3p4/3Pp3/4P1p1/3K2P1/1pNP2p1/prp1p1P1/QnkbB3 w - - | c3d5

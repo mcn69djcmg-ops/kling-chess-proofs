@@ -1,0 +1,25 @@
+CHESS_SOLVER_PROOF_V1
+VARIANT standard8x8
+ROOT 8/2N5/pp6/r4p1p/bPp1pPkP/PpPpR3/1B1P2N1/3K4 w - - 0 1
+CLAIM WHITE_WINS
+OR_NODES 20
+4N3/8/1p6/pr3p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4N3/8/1p6/r4p1p/bpp1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4N3/8/pp6/2r2p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4N3/8/pp6/3r1p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4N3/8/pp6/4rp1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4N3/8/pp6/5p1p/brp1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4N3/8/pp6/r4p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4N3/8/rp6/1p3p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4N3/r7/1p6/1p3p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6
+4b3/8/pp6/r2N1p1p/2p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | d5f6
+8/2N5/1p6/rp3p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | c7e8
+8/2N5/pp6/1r3p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | c7e8
+8/2N5/pp6/r4p1p/bPp1pPkP/PpPpR3/1B1P2N1/3K4 w - - | b4b5
+8/2N5/pp6/rb3p1p/2p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | c7d5
+8/3b4/pp6/r2N1p1p/2p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | d5f6
+8/8/pp6/1b1N1p1p/2p1pPkP/rpPpR3/1B1P2N1/3K4 w - - | d5f6
+8/8/pp6/1b1N1p1p/r1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | d5f6
+8/8/pp6/r2N1p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | d5f6
+8/8/ppb5/r2N1p1p/2p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | d5f6
+r3N3/8/1p6/1p3p1p/b1p1pPkP/PpPpR3/1B1P2N1/3K4 w - - | e8f6

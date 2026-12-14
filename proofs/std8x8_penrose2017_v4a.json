@@ -1,0 +1,12 @@
+{
+  "version": "ABSTRACT_FORTRESS_V4A_1",
+  "kind": "V4A_ENTOMBED_PRISON",
+  "root_fen": "8/p7/kpP5/qrp1b3/rpP2b2/pP4b1/P3K3/8 w - -",
+  "defender": "w",
+  "mover_piece": "K",
+  "cycle_sq_a": "e2",
+  "cycle_sq_b": "d1",
+  "permanent_wall": "a2,a3,b3,a4,b4,c4,a5,b5,c5,a6,b6,c6,a7",
+  "frozen_attacker": "a3,a4,b4,a5,b5,c5,a6,b6,a7",
+  "attacker_zone_sq": 35
+}

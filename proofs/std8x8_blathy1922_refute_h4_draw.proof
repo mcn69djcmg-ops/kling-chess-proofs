@@ -1,0 +1,30 @@
+CHESS_SOLVER_PROOF_V1
+VARIANT standard8x8
+ROOT 8/8/8/2p5/1pp4P/brpp4/qpprpK2/1nkbn3 b - - 0 1
+CLAIM BLACK_AT_LEAST_DRAW
+OR_NODES 25
+4K3/8/5q2/2p1n3/1pp5/brpp4/qpp3r1/1nkb4 b - - | d1h5
+5K2/8/8/2p1n3/1pp4q/brpp4/qpp3r1/1nkb4 b - - | h4f6
+7K/8/5rq1/2p5/1pp4P/brpp4/qpp5/1nkb4 b - - | f6f8
+8/6K1/8/2p1n3/1pp4q/brpp4/qpp1r3/1nkb4 b - - | e2g2
+8/7K/5r2/2p5/1pp4P/brpp4/qpp5/1nkb2q1 b - - | g1g6
+8/8/6K1/2p5/1pp4q/brpp1n2/qpp1r3/1nkb4 b - - | f3e5
+8/8/7K/2p5/1pp4P/brpp4/qpp2r2/1nkb2q1 b - - | f2f6
+8/8/8/2p1nK2/1pp4q/brpp4/qpp1r3/1nkb4 b - - | e5f3
+8/8/8/2p1q3/1pp3KP/brpp1n2/qppr4/1nkb4 b - - | f3e1
+8/8/8/2p1q3/1pp3KP/brpp4/qppr4/1nk1n3 b - - | d2g2
+8/8/8/2p1q3/1pp4P/brpp3K/qpp3r1/1nk1n3 b - - | e5h2
+8/8/8/2p1q3/1pp4P/brpp3K/qppr4/1nkbn3 b - - | d1g4
+8/8/8/2p2K2/1pp4q/brpp1n2/qppr4/1nkb4 b - - | d2e2
+8/8/8/2p3K1/1pp4P/brpp4/qpp2r2/1nkbq3 b - - | e1g1
+8/8/8/2p4P/1pp5/brpp1n2/qpprpK2/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp2K1P/brpp1n2/qppr4/1nkbq3 b - - | e1e5
+8/8/8/2p5/1pp2K1P/brpp4/qppr4/1nkbq3 b - - | d2f2
+8/8/8/2p5/1pp3KP/brpp1n2/qppr4/1nkbq3 b - - | e1h4
+8/8/8/2p5/1pp4P/brpp1K2/qpprp3/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp4P/brpp1n1K/qppr4/1nkbq3 b - - | e1h4
+8/8/8/2p5/1pp4P/brpp1n2/qpprp1K1/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp4P/brpp1nK1/qpprp3/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp4P/brpp2K1/qpp2r2/1nkbq3 b - - | e1e3
+8/8/8/2p5/1pp4P/brpp4/qpprpK2/1nkbn3 b - - | e1f3
+8/8/8/2p5/1pp4P/brppKn2/qpprp3/1nkb4 b - - | e2e1q

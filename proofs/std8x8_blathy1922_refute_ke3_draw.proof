@@ -1,0 +1,63 @@
+CHESS_SOLVER_PROOF_V1
+VARIANT standard8x8
+ROOT 8/8/8/2p5/1pp5/brppK3/qpprp2P/1nkbn3 b - - 0 1
+CLAIM BLACK_AT_LEAST_DRAW
+OR_NODES 58
+1K6/8/2q5/2p5/1pp4n/brpp1b2/qppr4/1nk5 b - - | c6b6
+1K6/8/2q5/2p5/1pp5/brpp1b2/qppr2nP/1nk5 b - - | c6b6
+1q6/8/8/2K5/1pp5/brpp1b2/qppr2nP/1nk5 b - - | b8e5
+1q6/8/8/K7/1pp5/brpp1b2/qppr2nP/1nk5 b - - | b8a8
+1q6/8/K7/8/1pp5/brpp1b2/qppr2nP/1nk5 b - - | b8b7
+2K5/8/1q6/2p5/1pp4n/brpp1b2/qppr4/1nk5 b - - | f3g4
+2K5/8/1q6/2p5/1pp5/brpp1b2/qppr2nP/1nk5 b - - | f3g4
+2K5/8/3q4/2p5/1pp4n/brpp1b2/qppr4/1nk5 b - - | h4g2
+2K5/8/3q4/2p5/1pp5/brpp1b2/qppr2nP/1nk5 b - - | d6c6
+3K4/8/2q5/2p5/1pp4n/brpp1b2/qppr4/1nk5 b - - | c6d6
+3K4/8/2q5/2p5/1pp5/brpp1b2/qppr2nP/1nk5 b - - | c6d6
+4K3/8/3q4/2p5/1pp4n/brpp1b2/qppr4/1nk5 b - - | f3h5
+4K3/8/3q4/2p5/1pp5/brpp1b2/qppr2nP/1nk5 b - - | f3h5
+4q3/2K5/8/2p5/1pp4n/brpp1b1P/qppr4/1nk5 b - - | f3h1
+4q3/2K5/8/2p5/1pp4n/brpp1b2/qppr4/1nk5 b - - | e8c6
+4q3/2K5/8/2p5/1pp5/brpp1b2/qppr2nP/1nk5 b - - | e8c6
+4q3/8/1K6/2p5/1pp4n/brpp3P/qppr4/1nk4b b - - | e8c6
+4q3/8/3K4/2p5/1pp4P/brpp1b2/qppr2n1/1nk5 b - h3 | g2h4
+4q3/8/3K4/2p5/1pp4n/brpp3P/qppr4/1nk4b b - - | h1f3
+4q3/8/3K4/2p5/1pp5/brpp1b1P/qppr2n1/1nk5 b - - | g2h4
+4q3/8/8/2K5/1pp4n/brpp1b1P/qppr4/1nk5 b - - | e8c6
+4q3/8/8/2K5/1pp4n/brpp1b2/qppr4/1nk5 b - - | e8c6
+4q3/8/8/2K5/1pp5/brpp1b2/qppr2nP/1nk5 b - - | e8e5
+8/1q6/8/K7/1pp5/brpp1b2/qppr2nP/1nk5 b - - | b7a8
+8/4q3/6K1/2p5/1pp5/brpp4/qppr2nP/1nkb4 b - - | g2h4
+8/4q3/7K/2p5/1pp4n/brpp4/qppr3P/1nkb4 b - - | d2h2
+8/4q3/8/2p2K2/1pp4P/brpp4/qppr2n1/1nkb4 b - h3 | g2h4
+8/4q3/8/2p2K2/1pp5/brpp3P/qppr2n1/1nkb4 b - - | g2h4
+8/4q3/8/2p5/1pp2K1n/brpp3P/qppr4/1nkb4 b - - | d2g2
+8/4q3/8/2p5/1pp2K1n/brpp4/qppr4/1nkb4 b - - | d2f2
+8/4q3/8/2p5/1pp4n/brpp2K1/qpp2r2/1nkb4 b - - | e7e3
+8/8/1K6/4q3/1pp5/brpp1b2/qppr2nP/1nk5 b - - | e5b8
+8/8/2q5/2p5/1pK5/brpp1b2/qppr2nP/1nk5 b - - | g2e3
+8/8/2q5/8/1p1K4/brpp1b2/qppr2nP/1nk5 b - - | c6d5
+8/8/2q5/8/1ppK3n/brpp1b1P/qppr4/1nk5 b - - | d2e2
+8/8/2q5/8/1ppK3n/brpp1b2/qppr4/1nk5 b - - | d2e2
+8/8/2q5/K1p5/1p6/brpp1b2/qppr2nP/1nk5 b - - | c6a8
+8/8/2q5/K1p5/1pp4n/brpp3P/qppr4/1nk4b b - - | h1g2
+8/8/2q5/K7/1pp5/brpp1b2/qppr2nP/1nk5 b - - | c6a8
+8/8/3K4/2p5/1pp5/brpp1b2/qppr2nP/1nk1q3 b - - | e1e8
+8/8/4q3/1Kp5/1p6/brpp1b2/qppr2nP/1nk5 b - - | e6c6
+8/8/4q3/2K5/1p6/brpp1b2/qppr2nP/1nk5 b - - | e6c6
+8/8/8/2K5/1pp5/brpp1b2/qppr2nP/1nk1q3 b - - | e1e5
+8/8/8/2p2K2/1pp5/brpp4/qppr2nP/1nkbq3 b - - | e1e7
+8/8/8/2p5/1pK5/brpp1b2/qppr2nP/1nk1q3 b - - | e1e6
+8/8/8/2p5/1pp1K3/brpp4/qpprp1nP/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp4K/brppq3/qpp2r2/1nkb4 b - - | f2h2
+8/8/8/2p5/1pp5/brpp1K2/qpprp1nP/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp5/brpp4/qpprpKnP/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp5/brppK3/qpprp2P/1nkbn3 b - - | e1g2
+8/8/8/2pK4/1pp5/brpp4/qppr2nP/1nkbq3 b - - | d1f3
+8/8/8/4q3/1pK5/brpp1b2/qppr2nP/1nk5 b - - | g2e3
+8/K7/2q5/2p5/1p6/brpp1b2/qppr2nP/1nk5 b - - | c6b7
+8/K7/2q5/2p5/1pp4n/brpp3P/qppr4/1nk4b b - - | c6b7
+q7/8/1K6/2p5/1p6/brpp1b2/qppr2nP/1nk5 b - - | a8c6
+q7/8/1K6/8/1pp5/brpp1b2/qppr2nP/1nk5 b - - | a8b8
+q7/8/8/1K6/1pp5/brpp1b2/qppr2nP/1nk5 b - - | a8c6
+q7/8/8/1Kp5/1p6/brpp1b2/qppr2nP/1nk5 b - - | a8c6

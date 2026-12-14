@@ -1,0 +1,12 @@
+CHESS_SOLVER_PROOF_V1
+VARIANT standard8x8
+ROOT 8/8/8/2p5/1pp5/brpp3P/qpprpK2/1nkbn3 b - - 0 1
+CLAIM BLACK_AT_LEAST_DRAW
+OR_NODES 7
+8/8/8/2p5/1pp4P/brpp4/qpprpKn1/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp5/brpp1K1P/qpprp1n1/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp5/brpp2KP/qpprp1n1/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp5/brpp3P/qppr2nK/1nkbq3 b - - | g2e3
+8/8/8/2p5/1pp5/brpp3P/qpprp1K1/1nkb4 b - - | e2e1q
+8/8/8/2p5/1pp5/brpp3P/qpprp1n1/1nkb2K1 b - - | e2e1q
+8/8/8/2p5/1pp5/brpp3P/qpprpK2/1nkbn3 b - - | e1g2

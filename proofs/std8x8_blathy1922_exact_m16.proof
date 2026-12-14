@@ -1,0 +1,21 @@
+CHESS_SOLVER_PROOF_V1
+VARIANT standard8x8
+ROOT 8/8/8/2p5/1pp5/brpp4/qpprpK1P/1nkbn3 w - - 0 1
+CLAIM WHITE_WINS
+OR_NODES 16
+7N/8/8/2p5/1pp5/brpp4/1pprp3/qnkbK3 w - - | h8g6
+8/7P/8/2p5/1pp5/brpp4/qpprp3/1nkbK3 w - - | h7h8n
+8/8/1N6/8/1pp5/brpp4/1pprp3/qnkbK3 w - - | b6c4
+8/8/4N3/2p5/1pp5/brpp4/qpprp3/1nkbK3 w - - | e6c5
+8/8/6N1/2p5/1pp5/brpp4/qpprp3/1nkbK3 w - - | g6f4
+8/8/7P/2p5/1pp5/brpp4/1pprp3/qnkbK3 w - - | h6h7
+8/8/8/2N5/1pp5/brpp4/1pprp3/qnkbK3 w - - | c5a4
+8/8/8/2p4P/1pp5/brpp4/qpprp3/1nkbK3 w - - | h5h6
+8/8/8/2p5/1pp2N2/brpp4/1pprp3/qnkbK3 w - - | f4e6
+8/8/8/2p5/1pp4P/brpp4/1pprp3/qnkbK3 w - - | h4h5
+8/8/8/2p5/1pp5/brpp3P/qpprp3/1nkbK3 w - - | h3h4
+8/8/8/2p5/1pp5/brpp4/1pprp2P/qnkbK3 w - - | h2h3
+8/8/8/2p5/1pp5/brpp4/qpprpK1P/1nkbn3 w - - | f2e1
+8/8/8/8/1pN5/brpp4/qpprp3/1nkbK3 w - - | c4a5
+8/8/8/8/Npp5/brpp4/qpprp3/1nkbK3 w - - | a4b6
+8/8/8/N7/1p6/brpp4/1pprp3/qnkbK3 w - - | a5b3

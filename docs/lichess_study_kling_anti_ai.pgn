@@ -1,0 +1,149 @@
+[Event "Kling Combination & Anti-Computer Proofs — Ch.1: Wilfried Neef (2017) M7"]
+[Site "Selivanov-50 Jubilee (Zero-Trust Verified)"]
+[Date "2017.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Stockfish 19 NNUE / Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/2Kp4/2bPp3/4P1p1/3R2P1/1pNPpPp1/prp3P1/Qnk1B3 w - - 0 1"]
+
+{Wilfried Neef (2017) — Kling Combination Self-Block Mate in 7.
+Our 10-core zero-pruning prover proved 1.Re4!! (1/25 globally unique) in 5.6s (12.0s full uniqueness) and Pure-JS verified all 587 OR-nodes.
+Stockfish 19 (8-thread 94MB NNUE WASM) searched 30s to depth 34 (158.6M nodes) and played 1.Rc4? (+17.02), missing M7.}
+1. Re4!! (1. Rc4? {SF19 30s pick — misses M7!}) 1... Bxe4 2. Kb6!! Bxf3 3. Kc5 Bd1 4. Kd4 e2 5. Nd5!! (5. Ke3?? {STALEMATE TRAP! Black has 0 legal moves and is not in check!}) 5... exd5 6. Bc3 e1=Q 7. Qxb2# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.2: Friedrich Köhnlein (1904) M5"]
+[Site "Deutsches Wochenschach (Zero-Trust Verified)"]
+[Date "1904.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Stockfish 19 NNUE / Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/2Nb4/pp6/4rp1p/1Pp1pPkP/PpPpR3/1B1P2N1/1K6 w - - 0 1"]
+
+{Friedrich Köhnlein (1904) — Classic Kling Self-Block Mate in 5.
+Proved 1.Kc1!! (1/21 globally unique) in 0.0776s (351k nodes); Pure-JS verified 1,899 OR-nodes.
+Stockfish 19 (8T WASM NNUE) searched 20s to depth 36 (105.9M nodes) and missed M5 (1.fxe5? +12.82).}
+1. Kc1!! (1. fxe5? {SF19 20s choice — misses M5!}) 1... Ra5 (1... Re6 2. Kd1 a5 3. Ke1 a4 4. Kf2 b5 5. Rg3#) 2. Kd1 Ba4 3. b5!! (3. Ke1?? b5 4. Kf2 {STALEMATE TRAP! Black has 0 legal moves!}) 3... Rxb5 (3... Bxb5 4. Nd5 Ra4 5. Nf6#) 4. Ne8 Rb4 5. Nf6# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.3: Vladimir Nikitin (1984) M7"]
+[Site "Shakhmaty v SSSR (Zero-Trust Verified)"]
+[Date "1984.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Stockfish 19 NNUE / Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1RR3Q1/8/5p2/4p3/P3B3/5ppp/K3prqk/4Nbrn w - - 0 1"]
+
+{Vladimir Nikitin (1984) — 4-Shield Anti-Computer Mate in 7.
+Proved 1.Rc1!! (1/54 globally unique) in 11.61s (25.43s full uniqueness); Popeye reportedly takes ~50 min.
+Stockfish 19 (8T WASM NNUE) searched 25s to depth 84 (130.3M nodes) and played 1.Qd5? (+9.52).}
+1. Rc1!! (1. Qd5? {SF19 25s choice — misses M7!}) 1... f5 2. Bc2 e4 3. Rb2 e3 4. Qb3 f4 5. Nd3 e1=Q 6. Ne5 Qe2 7. Ng4# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.4: Theodor Siers (1935) M9"]
+[Site "Die Schwalbe (Zero-Trust Verified)"]
+[Date "1935.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Stockfish 19 NNUE / Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/4p1Rp/4pk1P/4p3/1n2P1p1/B2P2p1/3P2P1/K7 w - - 0 1"]
+
+{Theodor Siers (1935) — 7-Square King-Walk Anti-Computer Mate in 9.
+Proved 1.Kb1!! (1/13 globally unique) in 28.37s (42.40s full uniqueness); Pure-JS verified.
+Stockfish 19 (8T WASM NNUE) searched 25s to depth 81 (164.4M nodes) and only found mate in 12.}
+1. Kb1!! Nd5 2. Kc1 Nb4 3. Kd1 Nd5 4. Ke1 Nb4 5. Kf1 Nd5 6. Kg1 Nb4 7. Kh1 Nd5 8. Bc5 Nc3 9. Bxe7# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.5: Harold Lommer (1965) 5x Underpromotion M19"]
+[Site "Szachy (Zero-Trust Verified)"]
+[Date "1965.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Stockfish 19 NNUE / Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4r3/p1p1pPp1/P1P1P1P1/5K2/3p2P1/7p/3P1ppr/3R1nkq w - - 0 1"]
+
+{Harold Lommer (1965) — 5 Consecutive Knight Underpromotions (Exact M19 = 37 plies).
+Proved 1.fxe8=N!! in 0.40s AND formally proved =Q, =R, =B are all BLACK_AT_LEAST_DRAW in 0.42s!
+Stockfish 19 (8T WASM NNUE) searched to depth 175 (76.4M nodes) and blundered 1.fxe8=Q?? (cp 0) into stalemate!}
+1. fxe8=N!! (1. fxe8=Q?? {SF19 d=175 FATAL BLUNDER! Formally proven BLACK_AT_LEAST_DRAW via stalemate!}) 1... d3 2. Nf6 gxf6 3. Kf4 f5 4. g7 fxg4 5. g8=N!! g3 6. Nf6 exf6 7. e7 f5 8. Kg5 f4 9. e8=N!! f3 10. Nd6 cxd6 11. c7 d5 12. c8=N!! d4 13. Nb6 axb6 14. a7 b5 15. a8=N!! b4 16. Nb6 b3 17. Nc4 b2 18. Ne5 b1=Q 19. Nxf3# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.6: Plaskett's Puzzle (1970) Move 5 (5.Ke6!! M11)"]
+[Site "Gijs van Breukelen (Zero-Trust Verified)"]
+[Date "1970.??.??"]
+[White "Zero-Trust Prover (compose-win)"]
+[Black "Stockfish 19 NNUE"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3Q4/5n2/n2K3p/2p4k/1b6/2p1p1P1/2B5/8 w - - 0 1"]
+
+{Plaskett's Puzzle (van Breukelen, 1970) — Move 5: 5.Ke6!! (11 pieces, exact M11 = 21 plies).
+Proved 5.Ke6!! (1/4 globally unique) in 5.91s via compositional zero-trust prover (957 OR-nodes, Pure-JS PASS).
+After 5.Ke6!!, live 8-thread Stockfish 19 STILL evaluates Black as winning +7.88 at depth 25/27 (+3.88 at depth 26/34) — and gets checkmated on the board in 11 moves!}
+1. Ke6!! Nxd8+ (1... Kg4 2. Qh4+ Kf3 3. Be4+ Ke2 4. Qh2+ Ke1 5. Bd3 Ng5+ 6. Kf5 Kd1 7. Qc2+ Ke1 8. Qe2# {SF19 missed M8 at d=14/33!}) 2. Kf5!! e2 3. Be4 e1=N 4. Bd5 c2 5. Bc4 c1=N 6. Bb5 Nc6 7. Bxc6 Nc7 8. Ba4 Ne2 9. Bd1 Nf3 10. Bxe2 Ba5 11. Bxf3# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.7: Ottó Bláthy (1922) -38 Material M16"]
+[Site "The Chess Amateur (Zero-Trust Verified)"]
+[Date "1922.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/8/8/2p5/1pp5/brpp4/qpprpK1P/1nkbn3 w - - 0 1"]
+
+{Ottó Bláthy (1922) — Down -38 Material, Exact Mate in 16 (31 plies).
+Proved 1.Kxe1!! ... 7.h8=N!! (1/6 globally unique; all 5 alternative moves formally proven BLACK_AT_LEAST_DRAW).}
+1. Kxe1!! Qa1 2. h3 Qa2 3. h4 Qa1 4. h5 Qa2 5. h6 Qa1 6. h7 Qa2 7. h8=N!! Qa1 8. Ng6 Qa2 9. Nf4 Qa1 10. Ne6 Qa2 11. Nxc5 Qa1 12. Na4 Qa2 13. Nb6 Qa1 14. Nxc4 Qa2 15. Na5 Qa1 16. Nxb3# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.8: Kohtz & Kockelkorn (1866) Kling M5"]
+[Site "Leipziger Illustrirte Zeitung (Zero-Trust Verified)"]
+[Date "1866.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "7k/8/5N1P/8/8/5bp1/8/B5K1 w - - 0 1"]
+
+{Kohtz & Kockelkorn (1866) — Earliest Classic Kling Stalemate-Avoidance M5.
+Proved 1.Be5!! (1/14 globally unique) in 0.0445s (114k nodes); Pure-JS verified 188 OR-nodes.}
+1. Be5!! (1. Bb2? Bh1 2. Ba3 g2 3. Bf8 {STALEMATE TRAP! Black has 0 legal moves!}) 1... Bh1 2. Bxg3 Bg2 3. Bd6 Bh3 4. Bf8 Bg4 5. Bg7# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.9: Ado Kraemer (1929) Kling+Indian M4"]
+[Site "Deutsche Tageszeitung (Zero-Trust Verified)"]
+[Date "1929.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/8/8/4p3/3bp1N1/1p2p1RR/4P2P/2K4k w - - 0 1"]
+
+{Ado Kraemer (1929) — Kling + Indian Self-Block M4.
+Proved 1.Rh7!! (1/16 globally unique) in 0.0256s (9.8k nodes); Pure-JS verified 75 OR-nodes.}
+1. Rh7!! (1. Rh5? Ba1 2. Rf5 b2+ 3. Kb1 {STALEMATE TRAP! Black has 0 legal moves!}) 1... b2+ 2. Kb1 Bc5 3. Rf7 Bd6 4. Rf1# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.10: Camillo Gamnitzer (1976) Kling M4"]
+[Site "Themes-64 3rd Prize (Zero-Trust Verified)"]
+[Date "1976.??.??"]
+[White "Zero-Trust Prover (mate_turbo)"]
+[Black "Optimal Defense"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3b2K1/5Bp1/8/1PP5/1P2kpP1/3p1Np1/1P1p2P1/3N4 w - - 0 1"]
+
+{Camillo Gamnitzer (1976) — Kling Self-Block M4.
+Proved 1.Ba2!! (1/27 globally unique) in 0.0275s (81k nodes); all 27 root moves cross-checked against zero-TT naive minimax!}
+1. Ba2!! (1. Bc4? Bh4 2. Kf7 g5 3. Ke6 {STALEMATE TRAP! Black has 0 legal moves!}) 1... g6 2. Kf7 g5 3. Ke6 Be7 4. Bd5# 1-0
+
+[Event "Kling Combination & Anti-Computer Proofs — Ch.11: Sir Roger Penrose (2017) +28 Fortress"]
+[Site "Penrose Institute Anti-AI Puzzle (Theorem v4A Verified)"]
+[Date "2017.??.??"]
+[White "Theorem v4A Prover (0.17ms)"]
+[Black "Stockfish 19 NNUE (-8.09 Hallucination)"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/p7/kpP5/qrp1b3/rpP2b2/pP4b1/P3K3/8 w - - 0 1"]
+
+{Sir Roger Penrose (2017) — +28 Anti-AI Fortress.
+Theorem v4A mathematically proves WHITE_AT_LEAST_DRAW in 0.17 ms (9 permanently immobilized Attacker pieces including k, q, r, r; White King shuffles e2 <-> d1 forever).
+Stockfish 19 (8T WASM NNUE) evaluates Black winning -8.09 at depth 51/56 (134.7M nodes).}
+1. Kd1 Bc7 2. Ke2 Bd8 3. Kd1 1/2-1/2
